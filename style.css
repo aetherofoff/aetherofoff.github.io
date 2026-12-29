@@ -187,3 +187,38 @@ dialog::backdrop{background:#000611d4;backdrop-filter:blur(8px)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media(forced-colors:active){h1 span,h2 span{color:CanvasText}}
 
+
+/* État du projet et journal */
+.stat strong #passed{display:inline;font:inherit;color:inherit;margin:0}
+.freshness{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:6px 14px;padding-top:16px;color:var(--soft);font-size:13px}
+.freshness a{display:inline-flex;align-items:center;gap:9px}
+.freshness time{font:inherit;color:#dfe7fb}
+.freshness a:hover,.freshness a:hover time,.freshness svg{color:var(--mint)}
+.freshness svg{width:15px;height:15px}
+.freshness svg:last-child{transform:rotate(45deg)}
+#stale{color:#f2c892}
+.qualification{margin-top:30px;max-width:377px}
+.qualification h3{font-size:17px;font-weight:600;letter-spacing:-.02em}
+.qualification dl{margin-top:11px;color:var(--soft);font-size:15px}
+.qualification dl div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.qualification dd{color:var(--mint);text-align:right;font-weight:550}
+.qualification .pending{color:#c3cae0}
+.qualification .error,#test-list .error svg,.stat.report.error strong{color:#ffb1ad}
+#test-list .error span{color:#ffc7c3}
+#test-list li span{min-width:0;overflow-wrap:anywhere}
+.journal-intro{margin-top:18px;color:var(--soft);max-width:70ch}
+#checklist:not([hidden]){display:flex;flex-wrap:wrap;column-gap:20px;row-gap:5px;margin-top:35px;color:var(--soft);font-size:15px}
+#check-title{color:#d7e2f5}
+.archive{margin-top:26px;border-top:1px solid var(--line)}
+.archive summary{color:#ced9f3;font-size:16px}
+.archive .journal{margin:8px 0 30px}
+.archive article p{padding:0;margin:0}
+.timeline details.current small{color:var(--mint)}
+@media(max-width:720px){
+ .freshness{justify-content:center;text-align:center;font-size:12px}
+ .freshness a{gap:6px;flex-wrap:wrap;justify-content:center}
+ .journal-intro,.qualification dl{font-size:14px}
+ .qualification{margin-top:25px}
+ .archive summary{font-size:15px}
+}
+@media(max-width:360px){.freshness svg:last-child{display:none}.stat.report strong svg{display:none}}
